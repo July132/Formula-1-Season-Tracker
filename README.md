@@ -10,7 +10,7 @@ The Formula 1 Season Tracker is a Django-based web application designed to manag
 ### Deployment
 This application is deployed using `Azure`. Follow the link to access the application.
 
-**Official URL:** https://formulaseasontracker-f8d6cme7h4hcethv.switzerlandnorth-01.azurewebsites.net/
+**Official URL:** https://formulaseasontracker-f8d6cme7h4hcethv.switzerlandnorth-01.azurewebsites.net/ (NOT USED CURRENTLY)
 
 ## Application Preview
 
@@ -77,8 +77,6 @@ cd <project-directory>
     - `ALLOWED_HOSTS`: Allowed hosts separated by commas, default ones are added for you
     - `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT`: Database settings
     - `CELERY_BROKER_URL`, `CELERY_RESULT_BACKEND`: Celery settings, should be a valid redis database (local or cloud)
-      - **FOR EXAMINERS:** If you do not have a redis database, you can use mine with the following URL (use it for both celery environment variables): `redis://default:rhwtfoLb77Qw2wv0h7TpOib9uzoen1PE@redis-18776.c282.east-us-mz.azure.cloud.redislabs.com:18776`  
-      Will be deleted after assessment.
     
 ### 3. Create Virtual Environment
 
@@ -117,7 +115,7 @@ python manage.py createsuperuser
 
 Follow the prompts to set username, email, and password.
 
-### 8. Start `Celery`
+### 7. Start `Celery`
 
 ```sh
 celery -A FormulaSeasonTracker worker -l info --pool=threads
@@ -129,7 +127,7 @@ In a new terminal:
 celery -A FormulaSeasonTracker beat -l info
 ```
 
-### 7. Run the Development Server
+### 8. Run the Development Server
 In a new terminal:  
 Enter the project folder again and also connect to the `venv`.
 
